@@ -1,16 +1,33 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { CONTENT, type Lang, type ServiceTier } from './data/content';
 import { Preloader } from './components/Preloader';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { EditorialPillars } from './components/EditorialPillars';
-import { PortfolioSection } from './components/PortfolioSection';
-import { ObsidianMonumentBand } from './components/ObsidianMonumentBand';
-import { AboutSanja } from './components/AboutSanja';
-import { ServicesSection } from './components/ServicesSection';
-import { ProcessAndFaq } from './components/ProcessAndFaq';
-import { BookingSection } from './components/BookingSection';
-import { Footer } from './components/Footer';
+
+const PortfolioSection = lazy(() =>
+  import('./components/PortfolioSection').then((m) => ({ default: m.PortfolioSection }))
+);
+const ObsidianMonumentBand = lazy(() =>
+  import('./components/ObsidianMonumentBand').then((m) => ({
+    default: m.ObsidianMonumentBand,
+  }))
+);
+const AboutSanja = lazy(() =>
+  import('./components/AboutSanja').then((m) => ({ default: m.AboutSanja }))
+);
+const ServicesSection = lazy(() =>
+  import('./components/ServicesSection').then((m) => ({ default: m.ServicesSection }))
+);
+const ProcessAndFaq = lazy(() =>
+  import('./components/ProcessAndFaq').then((m) => ({ default: m.ProcessAndFaq }))
+);
+const BookingSection = lazy(() =>
+  import('./components/BookingSection').then((m) => ({ default: m.BookingSection }))
+);
+const Footer = lazy(() =>
+  import('./components/Footer').then((m) => ({ default: m.Footer }))
+);
 
 export function App() {
   const [lang, setLang] = useState<Lang>('sr');
@@ -68,41 +85,45 @@ export function App() {
           onExplorePortfolio={() => scrollToSection('#portfolio')}
         />
 
-        <PortfolioSection
-          copy={copy.portfolio}
-          onRequestSimilar={handleRequestSimilar}
-        />
+        <Suspense fallback={<div className="min-h-[400px] bg-[#EBE2D5]" />}>
+          <PortfolioSection
+            copy={copy.portfolio}
+            onRequestSimilar={handleRequestSimilar}
+          />
 
-        <ObsidianMonumentBand
-          copy={copy.obsidianBand}
-          onBookClick={() => scrollToSection('#kontakt')}
-        />
+          <ObsidianMonumentBand
+            copy={copy.obsidianBand}
+            onBookClick={() => scrollToSection('#kontakt')}
+          />
 
-        <AboutSanja copy={copy.about} />
+          <AboutSanja copy={copy.about} />
 
-        <ServicesSection
-          copy={copy.services}
-          selectedTierId={selectedTierId}
-          onSelectTier={setSelectedTierId}
-          onProceedToBook={handleProceedToBook}
-        />
+          <ServicesSection
+            copy={copy.services}
+            selectedTierId={selectedTierId}
+            onSelectTier={setSelectedTierId}
+            onProceedToBook={handleProceedToBook}
+          />
 
-        <ProcessAndFaq
-          processCopy={copy.process}
-          reflectionsCopy={copy.reflections}
-          faqCopy={copy.faq}
-        />
+          <ProcessAndFaq
+            processCopy={copy.process}
+            reflectionsCopy={copy.reflections}
+            faqCopy={copy.faq}
+          />
 
-        <BookingSection
-          copy={copy.booking}
-          tiers={copy.services.tiers}
-          selectedTierId={selectedTierId}
-          onSelectTier={setSelectedTierId}
-          projectInspiration={projectInspiration}
-        />
+          <BookingSection
+            copy={copy.booking}
+            tiers={copy.services.tiers}
+            selectedTierId={selectedTierId}
+            onSelectTier={setSelectedTierId}
+            projectInspiration={projectInspiration}
+          />
+        </Suspense>
       </main>
 
-      <Footer copy={copy.footer} nav={copy.nav} />
+      <Suspense fallback={null}>
+        <Footer copy={copy.footer} nav={copy.nav} />
+      </Suspense>
     </div>
   );
 }

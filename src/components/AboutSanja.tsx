@@ -92,11 +92,13 @@ export function AboutSanja({ copy }: AboutSanjaProps) {
           >
             <div className="max-w-md mx-auto lg:ml-auto">
               <div className="rounded-[2rem] bg-[#E0D3C0]/60 ring-1 ring-[#705949]/15 p-2 shadow-[0_28px_60px_-24px_rgba(43,34,28,0.2)]">
-                <div className="overflow-hidden rounded-[calc(2rem-0.5rem)] aspect-[3/4] bg-[#DFD1BF]">
+                <div className="overflow-hidden rounded-[calc(2rem-0.5rem)] aspect-square bg-[#EEE6DA]">
                   <img
-                    src="/images/sanja-portrait.jpg"
+                    src="/images/sanja-studio.webp"
                     alt="Sanja Petrović — Dizajner enterijera"
                     className="w-full h-full object-cover object-top"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>

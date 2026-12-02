@@ -47,7 +47,7 @@ export function ObsidianMonumentBand({ copy, onBookClick }: ObsidianMonumentBand
             className="hidden md:block absolute left-[4%] top-8 w-52 lg:w-64 aspect-[4/3] overflow-hidden rounded-xl ring-1 ring-[#F3EEE8]/15 shadow-2xl opacity-45 brightness-75 transition-all duration-700 hover:opacity-80 hover:brightness-100"
           >
             <img
-              src="/images/interior-arch-1.jpg"
+              src="/images/interior-arch-1.webp"
               alt="Travertine stone texture"
               className="w-full h-full object-cover"
               loading="lazy"
@@ -60,7 +60,7 @@ export function ObsidianMonumentBand({ copy, onBookClick }: ObsidianMonumentBand
             className="hidden md:block absolute right-[4%] top-12 w-48 lg:w-60 aspect-[3/4] overflow-hidden rounded-xl ring-1 ring-[#F3EEE8]/15 shadow-2xl opacity-50 brightness-75 transition-all duration-700 hover:opacity-85 hover:brightness-100"
           >
             <img
-              src="/images/warm-bed-1.jpg"
+              src="/images/warm-bed-1.webp"
               alt="Golden afternoon linen light"
               className="w-full h-full object-cover"
               loading="lazy"
@@ -73,8 +73,8 @@ export function ObsidianMonumentBand({ copy, onBookClick }: ObsidianMonumentBand
             className="hidden lg:block absolute left-[10%] bottom-6 w-56 aspect-[16/10] overflow-hidden rounded-xl ring-1 ring-[#F3EEE8]/15 shadow-2xl opacity-45 brightness-75 transition-all duration-700 hover:opacity-80 hover:brightness-100"
           >
             <img
-              src="/images/kitchen-oak.jpg"
-              alt="Custom oak joinery lighting"
+              src="/images/sp-kitchen-rattan.webp"
+              alt="Custom oak joinery and rattan lighting"
               className="w-full h-full object-cover"
               loading="lazy"
             />
@@ -142,7 +142,7 @@ export function ObsidianMonumentBand({ copy, onBookClick }: ObsidianMonumentBand
             <div className="rounded-[2.2rem] bg-[#221C18] ring-1 ring-[#F3EEE8]/10 p-2.5">
               <div className="relative overflow-hidden rounded-t-[10rem] rounded-b-[1.6rem] aspect-[16/10] bg-[#120F0D]">
                 <img
-                  src="/images/arch-1.jpg"
+                  src="/images/arch-1.webp"
                   alt={copy.materialNote}
                   className="w-full h-full object-cover object-center transition-transform duration-1000 hover:scale-[1.03]"
                   loading="lazy"

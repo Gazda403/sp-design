@@ -215,7 +215,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       primaryCta: 'Izaberi nivo podrške',
       secondaryCta: 'Pogledaj projekte',
       quote: '“Jedan koncept. Jedna priča. Prostor osmišljen kao celina.”',
-      plateLabel: 'REZIDENCIJA SENJAK • 96 M²',
+      plateLabel: 'SALON DORĆOL • 78 M²',
       plateMeta: 'Travertin, topli hrast i prirodna jutarnja svetlost',
       insetCaption: 'DETALJ NIŠE • KUHINJSKI I DNEVNI MODUL',
     },
@@ -230,8 +230,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'Jedan koncept, jasna logika kretanja',
           description:
             'Pre nego što izaberemo ijedan komad nameštaja, rešavamo osnovu. Prostor dobija tok, skladne proporcije i mesto za svaku naviku.',
-          image: '/images/neutral-living-2.jpg',
-          caption: 'Dnevna zona u toplom hrastu i bukle tekstilu',
+          image: '/images/sp-oak-console.webp',
+          caption: 'Dnevna zona u toplom hrastu i letvicama',
           swatchLabel: 'Alabaster & Natur Hrast',
         },
         {
@@ -240,7 +240,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'Materijali koji stare dostojanstveno',
           description:
             'Prirodni travertin, brušeni kamen, lanene zavese i furnir punog drveta daju dubinu bez suvišne dekoracije i vizuelnog šuma.',
-          image: '/images/bath-3.jpg',
+          image: '/images/bath-3.webp',
           caption: 'Monolitna tuš zona u sečenom travertinu',
           swatchLabel: 'Honed Travertin & Bronza',
         },
@@ -250,7 +250,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'Scenografija svetla za svaki deo dana',
           description:
             'Indirektna LED rasveta, skriveni izvori i pažljivo kadrirana dnevna svetlost pretvaraju stan u mesto potpunog opuštanja.',
-          image: '/images/lounge-chair.jpg',
+          image: '/images/sp-sculptural-lounge.webp',
           caption: 'Skulpturalni kutak za čitanje i popodnevni odmor',
           swatchLabel: 'Topli Pesak & Terakota',
         },
@@ -278,8 +278,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '96 m²',
           year: '2026',
           category: 'KOMPLETAN ENTERIJER',
-          coverImage: '/images/living-beige.jpg',
-          secondaryImage: '/images/kitchen-oak.jpg',
+          coverImage: '/images/sp-loft-fireplace.webp',
+          secondaryImage: '/images/sp-kitchen-rattan.webp',
           summary:
             'Stan za četvoročlanu porodicu u kojem su dnevni boravak, trpezarija i kuhinja povezani u smirenu, suncem okupanu zonu bez pregrada.',
           challenge:
@@ -307,8 +307,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '68 m²',
           year: '2026',
           category: 'DIZAJN & PO MERI',
-          coverImage: '/images/bath-3.jpg',
-          secondaryImage: '/images/bedroom-1.jpg',
+          coverImage: '/images/bath-3.webp',
+          secondaryImage: '/images/bedroom-1.webp',
           summary:
             'Intiman gradski stan dizajniran kao hotelski apartman sa akcentom na spa kupatilu u kamenu i tihoj spavaćoj zoni sa zidnim lajsnama.',
           challenge:
@@ -335,10 +335,10 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '78 m²',
           year: '2025',
           category: 'IDEJNO REŠENJE',
-          coverImage: '/images/neutral-living-2.jpg',
-          secondaryImage: '/images/interior-warm-2.jpg',
+          coverImage: '/images/living-beige.webp',
+          secondaryImage: '/images/sp-oak-console.webp',
           summary:
-            'Svetli salon visokih plafona gde se klasični riblji kost parket susreće sa mekim bukle formama i skulpturalnom rasvetljenom bibliotekom.',
+            'Svetli salon visokih plafona gde se meke bukle forme i travertin susreću sa komodom od prirodnog hrasta i pletenim lusterima.',
           challenge:
             'Dugačak uski boravak sa velikim balkonskim prozorom delovao je prazno i akustički hladno.',
           solution:
@@ -363,8 +363,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '135 m²',
           year: '2025',
           category: 'ARHITEKTURA ENTERIJERA',
-          coverImage: '/images/bath-2.jpg',
-          secondaryImage: '/images/warm-bed-1.jpg',
+          coverImage: '/images/bath-2.webp',
+          secondaryImage: '/images/warm-bed-1.webp',
           summary:
             'Vikend-utočište u kojem mineralni tadelakt zidovi, mermerne niše i zlatni popodnevni odsjaji stvaraju ritam usporenog života.',
           challenge:
@@ -651,7 +651,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       primaryCta: 'Choose Support Level',
       secondaryCta: 'Explore Projects',
       quote: '“One concept. One story. A space designed as a cohesive whole.”',
-      plateLabel: 'SENJAK RESIDENCE • 96 M²',
+      plateLabel: 'DORĆOL SALON • 78 M²',
       plateMeta: 'Honed travertine, warm bleached oak & morning light',
       insetCaption: 'JOINERY DETAIL • SMOKED OAK & CERAMICS',
     },
@@ -666,8 +666,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'One unified concept, effortless movement',
           description:
             'Before selecting a single piece of furniture, we solve the floor plan. Every room gains intuitive circulation, balanced proportions, and purposeful storage.',
-          image: '/images/neutral-living-2.jpg',
-          caption: 'Sunlit salon in herringbone oak and soft boucle',
+          image: '/images/sp-oak-console.webp',
+          caption: 'Sunlit salon in warm oak joinery and slatted paneling',
           swatchLabel: 'Alabaster & Natural Oak',
         },
         {
@@ -676,7 +676,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'Materials chosen to age with grace',
           description:
             'Raw travertine limestone, brushed stone, woven linen drapery, and architectural wood veneer bring lasting depth without visual clutter.',
-          image: '/images/bath-3.jpg',
+          image: '/images/bath-3.webp',
           caption: 'Monolithic vein-cut travertine walk-in sanctuary',
           swatchLabel: 'Honed Travertine & Bronze',
         },
@@ -686,8 +686,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           title: 'Layered lighting for every hour of the day',
           description:
             'Concealed architectural LED coves, warm 2700K accents, and softly filtered daylight transform rooms into restful sanctuaries.',
-          image: '/images/lounge-chair.jpg',
-          caption: 'Sculptural reading corner in curved stone boucle',
+          image: '/images/sp-sculptural-lounge.webp',
+          caption: 'Sculptural reading corner in curved form and terracotta art',
           swatchLabel: 'Warm Sand & Terracotta',
         },
       ],
@@ -714,8 +714,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '96 m²',
           year: '2026',
           category: 'FULL INTERIOR',
-          coverImage: '/images/living-beige.jpg',
-          secondaryImage: '/images/kitchen-oak.jpg',
+          coverImage: '/images/sp-loft-fireplace.webp',
+          secondaryImage: '/images/sp-kitchen-rattan.webp',
           summary:
             'A sunlit family residence uniting living, dining, and custom oak kitchen zones into one serene, uninterrupted architectural narrative.',
           challenge:
@@ -743,8 +743,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '68 m²',
           year: '2026',
           category: 'INTERIOR & BESPOKE',
-          coverImage: '/images/bath-3.jpg',
-          secondaryImage: '/images/bedroom-1.jpg',
+          coverImage: '/images/bath-3.webp',
+          secondaryImage: '/images/bedroom-1.webp',
           summary:
             'An intimate city sanctuary evoking calm boutique-hotel composure through monolithic stone bathing rituals and tailored bedroom moldings.',
           challenge:
@@ -771,10 +771,10 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '78 m²',
           year: '2025',
           category: 'CONCEPT DESIGN',
-          coverImage: '/images/neutral-living-2.jpg',
-          secondaryImage: '/images/interior-warm-2.jpg',
+          coverImage: '/images/living-beige.webp',
+          secondaryImage: '/images/sp-oak-console.webp',
           summary:
-            'High-ceilinged urban living where classic herringbone parquet meets sculptural cream boucle seating and an illuminated dark-oak display niche.',
+            'High-ceilinged urban living where sculptural travertine and cream boucle meet custom oak joinery, vertical paneling, and woven pendants.',
           challenge:
             'An elongated narrow salon with tall balcony doors felt acoustically hollow and lacked an organizing focal wall.',
           solution:
@@ -799,8 +799,8 @@ export const CONTENT: Record<Lang, SiteContent> = {
           area: '135 m²',
           year: '2025',
           category: 'INTERIOR ARCHITECTURE',
-          coverImage: '/images/bath-2.jpg',
-          secondaryImage: '/images/warm-bed-1.jpg',
+          coverImage: '/images/bath-2.webp',
+          secondaryImage: '/images/warm-bed-1.webp',
           summary:
             'A countryside sanctuary shaped by mineral lime plaster, marble niches, brushed bronze fixtures, and soft afternoon sunbeams through sheer linen.',
           challenge:

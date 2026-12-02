@@ -111,7 +111,7 @@ export function BookingSection({
             <div className="rounded-[1.8rem] bg-[#F3EEE8]/80 ring-1 ring-[#705949]/15 p-2 max-w-md">
               <div className="overflow-hidden rounded-[calc(1.8rem-0.5rem)] aspect-[16/10] bg-[#D8C8B4]">
                 <img
-                  src="/images/interior-arch-1.jpg"
+                  src="/images/interior-arch-1.webp"
                   alt="Travertine material mood"
                   className="w-full h-full object-cover"
                   loading="lazy"

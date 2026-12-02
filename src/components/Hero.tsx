@@ -139,8 +139,10 @@ export function Hero({ copy, onPrimaryClick, onSecondaryClick }: HeroProps) {
                 {/* Inner Core Image */}
                 <div className="relative overflow-hidden rounded-[calc(2rem-0.5rem)] aspect-[4/5] bg-[#DFD1BF]">
                   <img
-                    src="/images/living-beige.jpg"
+                    src="/images/living-beige.webp"
                     alt={copy.plateLabel}
+                    fetchPriority="high"
+                    decoding="sync"
                     className="w-full h-full object-cover object-center transition-transform duration-1000 ease-[cubic-bezier(0.32,0.72,0,1)] hover:scale-[1.03]"
                   />
                   <div
@@ -165,7 +167,7 @@ export function Hero({ copy, onPrimaryClick, onSecondaryClick }: HeroProps) {
               >
                 <div className="overflow-hidden rounded-[calc(1.5rem-0.375rem)] aspect-[4/3]">
                   <img
-                    src="/images/interior-warm-2.jpg"
+                    src="/images/interior-warm-2.webp"
                     alt={copy.insetCaption}
                     className="w-full h-full object-cover"
                   />

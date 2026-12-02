@@ -12,20 +12,20 @@ export function Preloader({ onComplete }: PreloaderProps) {
   useEffect(() => {
     document.body.style.overflow = 'hidden';
     const start = performance.now();
-    const duration = 1950;
+    const duration = 950;
     let rafId = 0;
 
     const tick = (now: number) => {
       const elapsed = now - start;
       const t = Math.min(1, elapsed / duration);
       // Smooth architectural ease-out-quartic curve
-      const eased = 1 - Math.pow(1 - t, 3.2);
+      const eased = 1 - Math.pow(1 - t, 3);
       setProgress(Math.round(eased * 100));
 
       if (t < 1) {
         rafId = requestAnimationFrame(tick);
       } else {
-        setTimeout(() => setPhase('opening'), 220);
+        setTimeout(() => setPhase('opening'), 110);
       }
     };
 
@@ -43,7 +43,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
         setPhase('done');
         document.body.style.overflow = '';
         onComplete();
-      }, 950);
+      }, 680);
       return () => clearTimeout(timer);
     }
   }, [phase, onComplete]);
@@ -66,16 +66,16 @@ export function Preloader({ onComplete }: PreloaderProps) {
         <motion.div
           initial={{ y: '0%' }}
           animate={{ y: isOpening ? '-100%' : '0%' }}
-          transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
-          className="absolute inset-x-0 top-0 h-1/2 bg-[#181411] border-b border-[#9D705E]/35"
+          transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
+          className="absolute inset-x-0 top-0 h-1/2 bg-[#181411] border-b border-[#9D705E]/35 will-change-transform"
         />
 
         {/* Bottom Split Curtain */}
         <motion.div
           initial={{ y: '0%' }}
           animate={{ y: isOpening ? '100%' : '0%' }}
-          transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
-          className="absolute inset-x-0 bottom-0 h-1/2 bg-[#181411] border-t border-[#9D705E]/35"
+          transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
+          className="absolute inset-x-0 bottom-0 h-1/2 bg-[#181411] border-t border-[#9D705E]/35 will-change-transform"
         />
 
         {/* Center Architectural Stage (fades & lifts as curtains part) */}
@@ -84,7 +84,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
             opacity: isOpening ? 0 : 1,
             scale: isOpening ? 0.97 : 1,
           }}
-          transition={{ duration: 0.45, ease: [0.32, 0.72, 0, 1] }}
+          transition={{ duration: 0.35, ease: [0.32, 0.72, 0, 1] }}
           className="relative z-10 h-full w-full flex flex-col justify-between px-6 md:px-12 py-8 md:py-10 text-[#F3EEE8]"
         >
           {/* Ambient Warm Terracotta Bloom */}
@@ -126,7 +126,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
                 strokeWidth="1"
                 initial={{ pathLength: 0 }}
                 animate={{ pathLength: 1 }}
-                transition={{ duration: 1.25, ease: [0.32, 0.72, 0, 1] }}
+                transition={{ duration: 0.7, ease: [0.32, 0.72, 0, 1] }}
               />
 
               {/* Inner Classical Arch */}
@@ -136,7 +136,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
                 strokeWidth="1.25"
                 initial={{ pathLength: 0 }}
                 animate={{ pathLength: 1 }}
-                transition={{ duration: 1.45, delay: 0.15, ease: [0.32, 0.72, 0, 1] }}
+                transition={{ duration: 0.85, delay: 0.08, ease: [0.32, 0.72, 0, 1] }}
               />
 
               {/* Subtle Golden-Ratio Horizontal Axis */}
@@ -149,7 +149,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
                 strokeWidth="1"
                 initial={{ pathLength: 0 }}
                 animate={{ pathLength: 1 }}
-                transition={{ duration: 1.1, delay: 0.3, ease: [0.32, 0.72, 0, 1] }}
+                transition={{ duration: 0.6, delay: 0.12, ease: [0.32, 0.72, 0, 1] }}
               />
 
               {/* Vertical Center Axis */}
@@ -162,7 +162,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
                 strokeWidth="1"
                 initial={{ pathLength: 0 }}
                 animate={{ pathLength: 1 }}
-                transition={{ duration: 1.1, delay: 0.25, ease: [0.32, 0.72, 0, 1] }}
+                transition={{ duration: 0.6, delay: 0.1, ease: [0.32, 0.72, 0, 1] }}
               />
             </svg>
 
